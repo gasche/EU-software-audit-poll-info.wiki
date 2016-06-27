@@ -3,45 +3,17 @@ The European Union is organizing a pilote project on the idea of assigning a sma
 
 I learned of the poll by the follow blog post of eurodeputy Julia Reda: [Help the EU make free software more reliable and secure](https://juliareda.eu/2016/06/eu-free-software-security-audits/)
 
-The list is as follows:
+The list is as follows: 7-zip, Activiti, Apache Commons
+(selected library), Apache HTTP Server, BouncyCastle, Drupal,
+ElasticSearch, Filezilla, Git client, KeePass, Linux - selected system
+library, MySQL, Notepad++, Tomcat, VLC Media Player, WinSCP, xalan,
+xerces, Other (please specify).
 
-- 7-zip
-- Activiti
-- Apache Commons (selected library)
-- Apache HTTP Server
-- BouncyCastle
-- Drupal
-- ElasticSearch
-- Filezilla
-- Git client
-- KeePass
-- Linux - selected system library
-- MySQL
-- Notepad++
-- Tomcat
-- VLC Media Player
-- WinSCP
-- xalan
-- xerces
-- Other (please specify)
+This is a bit dry! The purpose of the current wiki is to accumulate (crowd-source) information and knowledge on the various projects proposed for auditing, so that you can build an informed opinion before casting your vote. See below for links to the various projects pages and a short description of what they are doing. See:
 
-This is a bit dry! The purpose of the current wiki is to accumulate (crowd-source) information and knowledge on the various projects proposed for auditing, so that you can build an informed opinion before casting your vote. See below for links to the various projects pages and a short description of what they are doing.
-
-You may wonder how the list has been built, here is the description in the poll. There is also the option to vote for another suggestion.
-
-> The list has been prepared based on inventory of open source
-software used in the European Commission in 2014 as well as the
-catalogue of products available for use within the European
-Commission as of June 2016.
-
-Please do not edit this wikipage with claims that people should vote for this or this project. The goal is to provide neutral information on the various projects to help people make a choice, not to make a choice for them. The following information/questions for example seem relevant to making a choice and could be discussed below:
-
-- links to the project homepage, concise description on each project (already done below)
-- links to wikipedia pages for the projects for external information (please feel free to contribute links)
-- information on whether the project has already received security audits or security funding
-- information on the level of security sensitivity of each project; what are the likely security failures coming from a project flaw that an audit could uncover?
-
-Again, this is a collaborative effort. Please feel free to modify this webpage to add more information.
+- [Project links and descriptions](https://github.com/gasche/EU-software-audit-poll-info/wiki#projects-links-and-descriptions) for this more informative presentation of the list
+- [About the list]() for information on how this list was selected for the pilot program
+- [How to contribute]() for recommendations on how to enhance this editable document
 
 ## Projects links and descriptions
 
@@ -101,3 +73,18 @@ Again, this is a collaborative effort. Please feel free to modify this webpage t
 
 - [xerces](http://xerces.apache.org/): libraries for parsing,
   validating and manipulating XML documents.
+
+## About the list
+
+You may wonder how the list has been built, here is the description in the poll. There is also the option to vote for another suggestion.
+
+## How to contribute
+
+Please do not edit this wikipage with claims that people should vote for this or this project. The goal is to provide neutral information on the various projects to help people make a choice, not to make a choice for them. The following information/questions for example seem relevant to making a choice and could be discussed below:
+
+- links to the project homepage, concise description on each project (already done below)
+- links to wikipedia pages for the projects for external information (please feel free to contribute links)
+- information on whether the project has already received security audits or security funding
+- information on the level of security sensitivity of each project; what are the likely security failures coming from a project flaw that an audit could uncover?
+
+Again, this is a collaborative effort. Please feel free to modify this webpage to add more information.
