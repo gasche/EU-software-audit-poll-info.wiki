@@ -1,6 +1,7 @@
-The European Union is organizing a pilote project on the idea of assigning a small budget for conducting security audits of open source software. As part of the project experiment, they want to try to audit one piece of software, and are currently running [a poll](https://ec.europa.eu/eusurvey/runner/EU-FOSSA-software-choice) to let you express a preference of which software to audit.
+The European Union is organizing a pilote project on the idea of assigning a small budget for conducting security audits of open source software. As part of the project experiment, they want to try to audit one piece of software, and are currently running a poll to let you express a preference of which software to audit:
+  [EU-FOSSA pilot project: consultation on the choice of software for a sample code review](https://ec.europa.eu/eusurvey/runner/EU-FOSSA-software-choice)
 
-I learned of the poll by the follow blog post of eurodeputy Julia Reda: [elp the EU make free software more reliable and secure](https://juliareda.eu/2016/06/eu-free-software-security-audits/)
+I learned of the poll by the follow blog post of eurodeputy Julia Reda: [Help the EU make free software more reliable and secure](https://juliareda.eu/2016/06/eu-free-software-security-audits/)
 
 The list is as follows:
 
