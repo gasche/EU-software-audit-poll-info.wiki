@@ -9,11 +9,13 @@ ElasticSearch, Filezilla, Git client, KeePass, Linux - selected system
 library, MySQL, Notepad++, Tomcat, VLC Media Player, WinSCP, xalan,
 xerces, Other (please specify).
 
-This is a bit dry! The purpose of the current wiki is to accumulate (crowd-source) information and knowledge on the various projects proposed for auditing, so that you can build an informed opinion before casting your vote. See below for links to the various projects pages and a short description of what they are doing. See:
+This is a bit dry! The purpose of the current wiki is to accumulate (crowd-source) information and knowledge on the various projects proposed for auditing, so that you can build an informed opinion before casting your vote. See [below](#projects-links-and-descriptions) for links to the various projects pages and a short description of what they are doing. See:
 
-- [Project links and descriptions](https://github.com/gasche/EU-software-audit-poll-info/wiki#projects-links-and-descriptions) for this more informative presentation of the list
-- [About the list]() for information on how this list was selected for the pilot program
-- [How to contribute]() for recommendations on how to enhance this editable document
+- [Project links and descriptions](#projects-links-and-descriptions) for this more informative presentation of the list
+- [About the list](#about-the-list) for information on how this list was selected for the pilot program
+- [How to contribute](#how-to-contribute) for recommendations on how to enhance this editable document
+
+Again, this is a collaborative effort. Please feel free to modify this webpage to add more information.
 
 ## Projects links and descriptions
 
@@ -76,7 +78,9 @@ This is a bit dry! The purpose of the current wiki is to accumulate (crowd-sourc
 
 ## About the list
 
-You may wonder how the list has been built, here is the description in the poll. There is also the option to vote for another suggestion.
+You may wonder how the list has been built, here is the description in the poll.
+
+> The list has been prepared based on inventory of open source software used in the European Commission in 2014 as well as the catalogue of products available for use within the European Commission as of June 2016.
 
 ## How to contribute
 
@@ -86,5 +90,3 @@ Please do not edit this wikipage with claims that people should vote for this or
 - links to wikipedia pages for the projects for external information (please feel free to contribute links)
 - information on whether the project has already received security audits or security funding
 - information on the level of security sensitivity of each project; what are the likely security failures coming from a project flaw that an audit could uncover?
-
-Again, this is a collaborative effort. Please feel free to modify this webpage to add more information.
